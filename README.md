@@ -20,13 +20,6 @@ This project simulates a real-world analytics engagement for a fictional UK-base
 
 The business wants to identify its most valuable customers and reduce churn among customers who are at risk of leaving. Leadership currently lacks a structured view of customer value, making retention efforts reactive rather than targeted.
 
-### Key Business Questions Answered
-- Who are our most valuable customers, and how much revenue do they actually contribute?
-- Which customers have gone quiet and are at risk of churning?
-- How do customer value and retention trend across time (by month, quarter, and year)?
-- How do customer value and churn differ across geographic markets?
-- What specific, concrete actions should the business take for each customer segment?
-
 ---
 
 ## Key Findings
